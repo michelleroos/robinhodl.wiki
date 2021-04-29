@@ -1,1 +1,1 @@
-* MVP
+* [MVP list](https://github.com/helloroos/livelihood_fullstack/wiki/MVP)
