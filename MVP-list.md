@@ -1,16 +1,16 @@
 # MVP list
-### Hosting on Heroku - 0.5 days
-### New account creation, login, and guest/demo login - 2 days
+### 1. Hosting on Heroku - 0.5 days
+### 2. New account creation, login, and guest/demo login - 2 days
 * Create a splash page
 * Create sign up/sign in functionality
 * Create a demo sign in
-### Asset Detail - 2 days
+### 3. Asset Detail - 2 days
 * Integrate API for crypto details
-### Asset Search - 2 days
+### 4. Asset Search - 2 days
 * Create a search functionality to find crypto
-### Dashboard + Portfolio
+### 5. Dashboard + Portfolio
 * Create a graph on the homepage
-### Watchlist - 1 day
+### 6. Watchlist - 1 day
 * Create a watchlist using CRUD
 * Production README - 0.5 days
 
