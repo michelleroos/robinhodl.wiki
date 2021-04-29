@@ -13,6 +13,7 @@
 ### 6. Watchlist - 1 day
 * Create a watchlist using CRUD
 * Production README - 0.5 days
+### 7. A production README - 0.5 days
 
 ## Bonus
 ### News
