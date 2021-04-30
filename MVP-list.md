@@ -9,7 +9,7 @@
 * Users can buy/sell assets
 ### 4. Asset Search - 2 days
 * Users can search for assets
-### 5. Dashboard + Portfolio
+### 5. Dashboard + Portfolio - 2 days
 * Users can view their investment over time
 * Users can view their investment details
 ### 6. Watchlist - 1 day
