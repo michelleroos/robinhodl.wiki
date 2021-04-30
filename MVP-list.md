@@ -4,17 +4,18 @@
 * Users can sign up (and are prompted with an error if incomplete/invalid details)
 * Users can sign in (and are prompted with an error if incomplete/invalid details)
 * Users can demo the site using a demo sign in
-### 3. Asset Detail - 2 days
-* Integrate API for crypto details
+### 3. Asset Details - 2 days
+* Users can view assets details
+* Users can buy/sell assets
 ### 4. Asset Search - 2 days
-* Create a search functionality to find crypto
+* Users can search for assets
 ### 5. Dashboard + Portfolio
-* Create a graph on the homepage
+* Users can view their investment over time
+* Users can view their investment details
 ### 6. Watchlist - 1 day
-* Create a watchlist using CRUD
-* Production README - 0.5 days
+Users can add or delete assets on their watchlist
 ### 7. A production README - 0.5 days
 
 ## Bonus
 ### News
-* Create a news feed using a news API
+Users can view a financial news feed
