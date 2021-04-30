@@ -13,9 +13,9 @@
 * Users can view their investment over time
 * Users can view their investment details
 ### 6. Watchlist - 1 day
-Users can add or delete assets on their watchlist
+* Users can add or delete assets on their watchlist
 ### 7. A production README - 0.5 days
 
 ## Bonus
 ### News
-Users can view a financial news feed
+* Users can view a financial news feed
