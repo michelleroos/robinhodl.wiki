@@ -23,15 +23,6 @@ coin\_symbol|string|not null
 created\_at|datetime|not null
 updated\_at|datetime|not null
 
-## `price`
-**column name**|**data type**|**details**
-:-----:|:-----:|:-----:
-id|integer|not null, primary key
-coin\_id|integer|not null
-hourly\_rate|integer|not null
-created\_at|datetime|not null
-updated\_at|datetime|not null
-
 ## `watchlist`
 **column name**|**data type**|**details**
 :-----:|:-----:|:-----:
