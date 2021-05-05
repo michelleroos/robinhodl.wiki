@@ -1,5 +1,4 @@
+* [Backend routes](https://github.com/helloroos/robinhodl_fullstack/wiki/Backend-routes)
 * [MVP list](https://github.com/helloroos/robinhodl_fullstack/wiki/MVP)
-* [Schema](https://github.com/helloroos/robinhodl_fullstack/wiki/schema)
 * [Sample state](https://github.com/helloroos/robinhodl_fullstack/wiki/Sample-state)
-* Frontend routes
-* Backend routes
+* [Schema](https://github.com/helloroos/robinhodl_fullstack/wiki/schema)
