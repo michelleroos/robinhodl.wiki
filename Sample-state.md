@@ -74,7 +74,7 @@
         userID: 1,
         firstName: "Groot",
         lastName: "Groot",
-        email: "just_groot@marvel.com"
+        email: "iamgroot@marvel.com"
     },
     ui: {
         modal: 'signup-offer',
