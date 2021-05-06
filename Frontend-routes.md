@@ -1,9 +1,28 @@
-* Root
-* App
-* NavBar
+* `Root`
+  * `App`
+  * `NavBar`
+    * `Logo`
+    * `Search`
+    * `NavPanel`
 
-* /HomePage
-* /SignUp
-* /LogIn
-* /users/:userID
-* /portfolio
+* `/splash`
+* `/signUp`
+* `/logIn`
+* `/logOut`
+* `/dashboard`
+  * `/portfolio`
+    * `/graph`
+    * `/coins`
+    * `/watchlist`
+  * `/buyingPower`
+  * `/newsFeed`
+* `/coin`
+  * `/graph`
+  * `/currentInvestment`
+  * `/about`
+  * `/history`
+  * `/orderForm`
+* `/transfer`
+  * `/buyingPower`
+  * `/history`
+  * `/transferForm`
