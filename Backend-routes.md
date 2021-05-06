@@ -11,14 +11,22 @@
 * `POST` `/api/session` - users can log in
 * `DELETE` `/api/session` - users can log out
 
+### `coins`
+* `GET` `/api/portfolio` - users can search for coins
+* `GET` `/api/portfolio/:id` - users can view a specific coin
+
 ### `portfolio`
-* `GET` `/api/portfolio/:id` - display user-specific portfolio of owned stock based on currentUser.id
+* `GET` `/api/portfolio/:id` - users can view their portfolio
+
+### `watch`
+* `POST` `api/watch` - users can add coins to watchlist
+* `DELETE` `api/watch/:id` - users can remove coins from watchlist
 
 ### `watchlist`
-* `GET` `/api/watchlist` - review all user-specific watchlists to the current logged in user
-* `POST` `/api/watchlist` - create a new user-specific watchlist of stocks
-* `PATCH` `/api/watchlist/:id` - edit name of user-specific watchlist
-* `DELETE` `/api/watchlist/:id` - delete user-specific watchlist of stock
+* `GET` `/api/watchlist` - users can view their watchlist
 
-### `coins`
-* `GET` `/api/coins/:id` - return stock information on a specific company
+### `order`
+* `POST` `api/order` - users can buy coins
+
+### `transfer`
+* `POST` `/api/transfer` - users can transfer funds into their account
