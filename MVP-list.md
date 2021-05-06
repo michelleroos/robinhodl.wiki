@@ -1,4 +1,3 @@
-# MVP list
 ### 1. Hosting on Heroku - 0.5 days
 ### 2. New account creation, login, and guest/demo login - 2 days
 * Users can navigate to a splash page
