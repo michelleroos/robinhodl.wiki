@@ -83,8 +83,8 @@
         email: "iamgroot@marvel.com"
     },
     ui: {
-        modal: 'signup-offer',
-        loading: 'true'
+        modal: true/false,
+        loading: true/false
     },
     errors: {
         login: ['Incorrect email or password.'],
