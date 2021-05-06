@@ -27,21 +27,27 @@
             1: {
                 id: 1,
                 userId: 1,
-                coinid: 3,
+                coinId: 3,
                 numCoins: 1003
             },
             2: {
                 id: 2,
                 userId: 1,
-                coinid: 4,
+                coinId: 4,
                 numCoins: 520
             },
         },
         watchlist: {
-            id: 1, 
-            userId: 1
+            1: {
+                id: 1,
+                coinId: 1
+            },
+            2: {
+                id: 2,
+                coinId: 2
+            }
         },
-        fundTransaction: {
+        transfer: {
             1: {
                 id: 1,
                 userId: 1,
@@ -52,21 +58,21 @@
                 id: 2,
                 userId: 1,
                 type: "withdrawal",
-                amount: 4000
+                amount: 9000
             },
         },
-        coinTransaction: {
+        order: {
             1: {
                 id: 1,
                 userId: 1,
-                coin: "SNX",
+                coinId: 3,
                 amount: 100
             },
             2: {
                 id: 2,
                 userId: 1,
-                coin: "BTC",
-                amount: 5
+                coinId: 4,
+                amount: 1000
             },
         },
     },
@@ -81,10 +87,9 @@
         loading: 'true'
     },
     errors: {
-        signin: ['Incorrect email or password.'],
-        signup: [['Field cannot be blank.'], ['Username already taken.']],
-        fundTransaction: ['Something went wrong. Please contact your bank.'],
-        coinTransaction: ['Insufficient funds to make this transaction.']
+        login: ['Incorrect email or password.'],
+        order: ['Not Enough Buying Power.'],
+        transfer: ['Something went wrong. Please contact your bank.']
     }
 }
 ```
