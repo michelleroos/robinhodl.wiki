@@ -1,4 +1,6 @@
 ```js
+const robinhodlSampleState = 
+
 {
     entities: {
         coins: {
@@ -77,14 +79,16 @@
         },
     },
     session: {
-        userID: 1,
-        firstName: "Groot",
-        lastName: "Groot",
-        email: "iamgroot@marvel.com"
+        currentUser: {
+            userID: 1,
+            firstName: "Groot",
+            lastName: "Groot",
+            email: "iamgroot@marvel.com"
+        }
     },
     ui: {
-        modal: true/false,
-        loading: true/false
+        modal: 'signup-offer',
+        loading: 'true'
     },
     errors: {
         login: ['Incorrect email or password.'],
