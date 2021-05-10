@@ -12,9 +12,20 @@ funds|integer|not null
 created\_at|datetime|not null
 updated\_at|datetime|not null
 * `user` `has_one` `portfolio`
+* `user` `has_one` `cash`
 * `user` `has_many` `watchlists`
 * `user` `has_many` `fund_transactions`
 * `user` `has_many` `coin_transactions`
+
+## `cash`
+**column name**|**data type**|**details**
+:-----:|:-----:|:-----:
+id|integer|not null, primary key
+user\_id|integer|not null, foreign\_key, indexed
+funds|integer|not null
+created\_at|datetime|not null
+updated\_at|datetime|not null
+* `watchlist` `belongs_to` `user`
 
 ## `coins`
 **column name**|**data type**|**details**
