@@ -7,7 +7,7 @@ first\_name|string|not null
 last\_name|string|not null
 password\_digest|string|not null
 session\_token|string|not null, unique, indexed
-birthday|datetime|not null
+dob|datetime|not null
 created\_at|datetime|not null
 updated\_at|datetime|not null
 * `user` `has_one` `portfolio`
