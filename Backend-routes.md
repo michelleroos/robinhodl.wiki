@@ -12,8 +12,8 @@
 * `DELETE` `/api/session` - users can log out
 
 ### `coins`
-* `GET` `/api/portfolio` - users can search for coins
-* `GET` `/api/portfolio/:id` - users can view a specific coin
+* `GET` `/api/coins` - users can search for coins
+* `GET` `/api/coins/:id` - users can view a specific coin
 
 ### `portfolio`
 * `GET` `/api/portfolio/:id` - users can view their portfolio
