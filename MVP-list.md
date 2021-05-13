@@ -2,7 +2,8 @@
 ### 2. New account creation, login, and guest/demo login - 2 days
 * Users can navigate to a splash page
 * Users can sign up 
-* Users can sign in 
+* Users can log in 
+* Users can log out 
 * Users are prompted with an error message they type in incomplete/incorrect details
 * Users can demo the site using a demo sign in
 * Users can sign out from anywhere on the site if they are signed in
