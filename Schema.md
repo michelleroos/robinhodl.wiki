@@ -14,7 +14,7 @@ updated\_at|datetime|not null
 * `user` `has_one` `cash`
 * `user` `has_many` `watchlists`
 * `user` `has_many` `fund_transactions`
-* `user` `has_many` `coin_transactions`
+* `user` `has_many` `token_transactions`
 
 ## `cash`
 **column name**|**data type**|**details**
@@ -26,12 +26,12 @@ created\_at|datetime|not null
 updated\_at|datetime|not null
 * `watchlist` `belongs_to` `user`
 
-## `coins`
+## `tokens`
 **column name**|**data type**|**details**
 :-----:|:-----:|:-----:
 id|integer|not null, primary key
-coin|string|not null
-coin\_symbol|string|not null
+token|string|not null
+token\_symbol|string|not null
 created\_at|datetime|not null
 updated\_at|datetime|not null
 
@@ -49,7 +49,7 @@ updated\_at|datetime|not null
 **column name**|**data type**|**details**
 :-----:|:-----:|:-----:
 id|integer|not null, primary key
-coin\_id|integer|not null, foreign\_key, indexed
+token\_id|integer|not null, foreign\_key, indexed
 watchlist\_id|integer|not null, foreign\_key, indexed
 created\_at|datetime|not null
 updated\_at|datetime|not null
@@ -60,8 +60,8 @@ updated\_at|datetime|not null
 :-----:|:-----:|:-----:
 id|integer|not null, primary key
 user\_id|integer|not null, foreign\_key, indexed
-coin\_id|integer|not null, foreign\_key, indexed
-num\_coins|integer|not null
+token\_id|integer|not null, foreign\_key, indexed
+num\_tokens|integer|not null
 created\_at|datetime|not null
 updated\_at|datetime|not null
 * `portfolio` `belongs_to` `user`
@@ -70,13 +70,13 @@ updated\_at|datetime|not null
 **column name**|**data type**|**details**
 :-----:|:-----:|:-----:
 id|integer|not null, primary key
-coin\_id|integer|not null, foreign\_key, indexed
+token\_id|integer|not null, foreign\_key, indexed
 user\_id|integer|not null, foreign\_key, indexed
-num\_coins|integer|not null
+num\_tokens|integer|not null
 market\_price|integer|not null
 created\_at|datetime|not null
 updated\_at|datetime|not null
-* `coin_transaction` `belongs_to` `user`
+* `token_transaction` `belongs_to` `user`
 
 ## `transfer`
 **column name**|**data type**|**details**
