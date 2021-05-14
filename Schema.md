@@ -32,6 +32,7 @@ updated\_at|datetime|not null
 id|integer|not null, primary key
 token|string|not null
 token\_symbol|string|not null
+market_price|integer|not null
 created\_at|datetime|not null
 updated\_at|datetime|not null
 
@@ -62,6 +63,7 @@ id|integer|not null, primary key
 user\_id|integer|not null, foreign\_key, indexed
 token\_id|integer|not null, foreign\_key, indexed
 num\_tokens|integer|not null
+market\_value|integer|not null
 created\_at|datetime|not null
 updated\_at|datetime|not null
 * `portfolio` `belongs_to` `user`
@@ -83,6 +85,7 @@ updated\_at|datetime|not null
 :-----:|:-----:|:-----:
 id|integer|not null, primary key
 user\_id|integer|not null, foreign\_key, indexed
+wallet\_id|integer|not null, foreign\_key, indexed
 transaction\_type|string|not null
 amount|integer|not null
 created\_at|datetime|not null
