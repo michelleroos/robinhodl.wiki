@@ -21,7 +21,7 @@ updated\_at|datetime|not null
 :-----:|:-----:|:-----:
 id|integer|not null, primary key
 user\_id|integer|not null, foreign\_key, indexed
-funds|integer|not null
+cash|integer|not null
 created\_at|datetime|not null
 updated\_at|datetime|not null
 * `watchlist` `belongs_to` `user`
